@@ -4,6 +4,8 @@ Panth MagePos (`Panth_MagePos`) adds an in-store point of sale to Magento 2. Cas
 
 Product page: [kishansavaliya.com/magento-2-pos.html](https://kishansavaliya.com/magento-2-pos.html)
 
+Built by [Kishan Savaliya](https://kishansavaliya.com/about). Need it installed or customised, or need other Magento 2 work? [Hire me](https://kishansavaliya.com/hire-me).
+
 ![POS workspace](docs/screenshots/02-workspace-light.png)
 
 ## Features
