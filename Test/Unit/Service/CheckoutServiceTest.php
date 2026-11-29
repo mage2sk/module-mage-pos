@@ -187,7 +187,6 @@ class CheckoutServiceTest extends TestCase
         $session->method('getSessionId')->willReturn(12);
 
         $method = new \ReflectionMethod(CheckoutService::class, 'generateReceiptNumber');
-        $method->setAccessible(true);
 
         $this->assertSame('main-12-5', $method->invoke($service, $register, $session));
     }
@@ -257,7 +256,6 @@ class CheckoutServiceTest extends TestCase
         ];
 
         $method = new \ReflectionMethod(CheckoutService::class, 'validatePayments');
-        $method->setAccessible(true);
 
         return $method->invoke($service, $payments, $grandTotal, $methods);
     }
