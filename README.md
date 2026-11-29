@@ -242,7 +242,7 @@ The module has no uninstall script. The `panth_pos_*` tables, the three `quote` 
 ## Support
 
 - Product page: [kishansavaliya.com/magento-2-pos.html](https://kishansavaliya.com/magento-2-pos.html)
-- Contact: [kishansavaliya.com/contact](https://kishansavaliya.com/contact)
+- Discord: [discord.gg/jkpZJfQGYP](https://discord.gg/jkpZJfQGYP)
 - Email: kishansavaliyakb@gmail.com
 - Issues: [github.com/mage2sk/module-mage-pos/issues](https://github.com/mage2sk/module-mage-pos/issues)
 
