@@ -246,6 +246,10 @@ The module has no uninstall script. The `panth_pos_*` tables, the three `quote` 
 - Email: kishansavaliyakb@gmail.com
 - Issues: [github.com/mage2sk/module-mage-pos/issues](https://github.com/mage2sk/module-mage-pos/issues)
 
+## Community
+
+Join [CTRL + ALT + AI](https://discord.gg/jkpZJfQGYP), a free Discord community to share prompts, compare AI tools, and learn from real experiments with agents and automation.
+
 ## Documentation
 
 A cashier guide covering every terminal flow is in [USER_GUIDE.md](USER_GUIDE.md).
