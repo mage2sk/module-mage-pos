@@ -32,7 +32,7 @@ Built by [Kishan Savaliya](https://kishansavaliya.com/about). Need it installed 
 |---|---|
 | Magento Open Source | 2.4.4 to 2.4.8 |
 | Adobe Commerce | 2.4.4 to 2.4.8 |
-| PHP | ~8.1.0, ~8.2.0, ~8.3.0, ~8.4.0 |
+| PHP | ~8.1.0, ~8.2.0, ~8.3.0, ~8.4.0, ~8.5.0 |
 
 Composer constraints: `magento/framework` ^103.0, `magento/module-sales` ^103.0, `magento/module-quote` ^101.2, `magento/module-catalog` ^104.0, `magento/module-customer` ^103.0, `magento/module-payment` ^100.4, `magento/module-backend` ^102.0, `magento/module-ui` ^101.2. It also requires `mage2kishan/module-core` ^1.0 (`Panth_Core`).
 
